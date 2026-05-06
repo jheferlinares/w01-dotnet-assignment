@@ -1,0 +1,49 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Basics",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/Basics/bin/Debug/net10.0/Basics.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/Basics",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Debug DependencyDemo",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/DependencyDemo/bin/Debug/net10.0/DependencyDemo.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/DependencyDemo",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Debug FileProcessor",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/FileProcessor/bin/Debug/net10.0/FileProcessor.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/FileProcessor",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Debug PizzaApi",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/PizzaApi/bin/Debug/net10.0/PizzaApi.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/PizzaApi",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    }
+  ]
+}

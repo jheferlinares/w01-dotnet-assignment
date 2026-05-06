@@ -1,0 +1,14 @@
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\bin\Debug\net10.0\FileProcessor.exe
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\bin\Debug\net10.0\FileProcessor.deps.json
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\bin\Debug\net10.0\FileProcessor.runtimeconfig.json
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\bin\Debug\net10.0\FileProcessor.dll
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\bin\Debug\net10.0\FileProcessor.pdb
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\FileProcessor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\FileProcessor.AssemblyInfoInputs.cache
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\FileProcessor.AssemblyInfo.cs
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\FileProcessor.csproj.CoreCompileInputs.cache
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\FileProcessor.dll
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\refint\FileProcessor.dll
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\FileProcessor.pdb
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\FileProcessor.genruntimeconfig.cache
+C:\Users\pc\w01-dotnet-assignment\FileProcessor\obj\Debug\net10.0\ref\FileProcessor.dll

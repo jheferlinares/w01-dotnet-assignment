@@ -1,0 +1,14 @@
+C:\Users\pc\w01-dotnet-assignment\Basics\bin\Debug\net10.0\Basics.exe
+C:\Users\pc\w01-dotnet-assignment\Basics\bin\Debug\net10.0\Basics.deps.json
+C:\Users\pc\w01-dotnet-assignment\Basics\bin\Debug\net10.0\Basics.runtimeconfig.json
+C:\Users\pc\w01-dotnet-assignment\Basics\bin\Debug\net10.0\Basics.dll
+C:\Users\pc\w01-dotnet-assignment\Basics\bin\Debug\net10.0\Basics.pdb
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\Basics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\Basics.AssemblyInfoInputs.cache
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\Basics.AssemblyInfo.cs
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\Basics.csproj.CoreCompileInputs.cache
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\Basics.dll
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\refint\Basics.dll
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\Basics.pdb
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\Basics.genruntimeconfig.cache
+C:\Users\pc\w01-dotnet-assignment\Basics\obj\Debug\net10.0\ref\Basics.dll

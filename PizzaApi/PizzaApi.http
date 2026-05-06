@@ -1,0 +1,6 @@
+@PizzaApi_HostAddress = http://localhost:5298
+
+GET {{PizzaApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

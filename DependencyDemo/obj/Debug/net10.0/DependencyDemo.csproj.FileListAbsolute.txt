@@ -1,0 +1,17 @@
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\bin\Debug\net10.0\DependencyDemo.exe
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\bin\Debug\net10.0\DependencyDemo.deps.json
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\bin\Debug\net10.0\DependencyDemo.runtimeconfig.json
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\bin\Debug\net10.0\DependencyDemo.dll
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\bin\Debug\net10.0\DependencyDemo.pdb
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\DependencyDemo.csproj.AssemblyReference.cache
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\DependencyDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\DependencyDemo.AssemblyInfoInputs.cache
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\DependencyDemo.AssemblyInfo.cs
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\DependencyDemo.csproj.CoreCompileInputs.cache
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\Dependen.9C77BAC0.Up2Date
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\DependencyDemo.dll
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\refint\DependencyDemo.dll
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\DependencyDemo.pdb
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\DependencyDemo.genruntimeconfig.cache
+C:\Users\pc\w01-dotnet-assignment\DependencyDemo\obj\Debug\net10.0\ref\DependencyDemo.dll
